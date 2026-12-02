@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherFlow - Beautiful Weather App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated Logo Splash Screen -->
+    <div class="splash-screen" id="splashScreen">
+        <div class="splash-container">
+            <div class="animated-logo">
+                <div class="logo-sun"></div>
+                <div class="logo-cloud"></div>
+                <div class="logo-rain">
+                    <div class="rain-drop"></div>
+                    <div class="rain-drop"></div>
+                    <div class="rain-drop"></div>
+                    <div class="rain-drop"></div>
+                    <div class="rain-drop"></div>
+                </div>
+            </div>
+            <h1 class="splash-title">WeatherFlow</h1>
+            <p class="splash-subtitle">Loading weather data...</p>
+            <div class="splash-loader"></div>
+        </div>
+    </div>
+
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="gradient-bg"></div>
+        <div class="floating-clouds">
+            <div class="cloud cloud-1"></div>
+            <div class="cloud cloud-2"></div>
+            <div class="cloud cloud-3"></div>
+        </div>
+        <div class="rain" id="rain"></div>
+        <div class="stars" id="stars"></div>
+        <div class="sun"></div>
+        <div class="moon"></div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="logo">🌦️ WeatherFlow</h1>
+            <p class="subtitle">Real-time weather for the world</p>
+        </header>
+
+        <!-- Search Section -->
+        <section class="search-section">
+            <div class="search-container">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    class="search-input" 
+                    placeholder="Search city, country, or place..."
+                    autocomplete="off"
+                >
+                <button id="searchBtn" class="search-btn">
+                    <span>🔍 Search</span>
+                </button>
+            </div>
+            <div id="suggestions" class="suggestions"></div>
+            <p class="info-text">Add your favorite locations to see their weather</p>
+        </section>
+
+        <!-- Weather Cards Grid -->
+        <section class="weather-grid" id="weatherGrid">
+            <div class="empty-state">
+                <p>🌍 No locations added yet</p>
+                <small>Search and add your first location above</small>
+            </div>
+        </section>
+
+        <!-- Default Cities -->
+        <section class="default-cities" id="defaultCities">
+            <h3>Popular Cities</h3>
+            <div class="popular-grid">
+                <button class="popular-btn" data-city="New York">New York, USA</button>
+                <button class="popular-btn" data-city="London">London, UK</button>
+                <button class="popular-btn" data-city="Tokyo">Tokyo, Japan</button>
+                <button class="popular-btn" data-city="Sydney">Sydney, Australia</button>
+                <button class="popular-btn" data-city="Paris">Paris, France</button>
+                <button class="popular-btn" data-city="Dubai">Dubai, UAE</button>
+                <button class="popular-btn" data-city="Singapore">Singapore</button>
+                <button class="popular-btn" data-city="Toronto">Toronto, Canada</button>
+            </div>
+        </section>
+    </div>
+
+    <!-- Loading Spinner -->
+    <div class="loading-spinner" id="loadingSpinner">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
